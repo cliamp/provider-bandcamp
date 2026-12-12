@@ -1,0 +1,59 @@
+{
+  "abi": 1,
+  "id": "bandcamp",
+  "name": "Bandcamp",
+  "version": "1.0.0",
+  "description": "Bandcamp music provider for cliamp",
+  "permissions": [
+    "provider",
+    "http",
+    "credentials"
+  ],
+  "commands": [
+    "check"
+  ],
+  "provider": {
+    "features": [
+      "search",
+      "artists",
+      "albums",
+      "refresh",
+      "write",
+      "create",
+      "resolve"
+    ],
+    "album_sort": [
+      {
+        "id": "newest",
+        "name": "Recently Added"
+      },
+      {
+        "id": "alphabeticalByName",
+        "name": "By Name"
+      },
+      {
+        "id": "alphabeticalByArtist",
+        "name": "By Artist"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "user",
+      "label": "User"
+    },
+    {
+      "key": "password",
+      "label": "Password",
+      "secret": true
+    },
+    {
+      "key": "url",
+      "label": "Url"
+    },
+    {
+      "key": "browse_sort",
+      "label": "Browse sort"
+    }
+  ]
+}
