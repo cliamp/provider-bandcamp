@@ -1,0 +1,30 @@
+{
+  "intro": "Browse your purchases and play tracks from your Bandcamp collection.",
+  "needs": [
+    "Subsonic username and password from Bandcamp Fan Settings"
+  ],
+  "next": "Open Bandcamp and choose Recent Purchases, or press Ctrl+F to search.",
+  "fields": {
+    "user": {
+      "help": "Find this in Bandcamp Fan Settings under Subsonic.",
+      "required": true
+    },
+    "password": {
+      "help": "Enter the password generated for Subsonic, not the website password.",
+      "required": true
+    },
+    "url": {
+      "help": "Optional. Leave blank to use the official Bandcamp server."
+    },
+    "browse_sort": {
+      "help": "Sort by purchase date, album name or artist.",
+      "default": "newest",
+      "choices": [
+        "newest",
+        "alphabeticalByName",
+        "alphabeticalByArtist"
+      ]
+    }
+  },
+  "shortcut": "K"
+}

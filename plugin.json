@@ -2,8 +2,8 @@
   "abi": 1,
   "id": "bandcamp",
   "name": "Bandcamp",
-  "version": "1.0.0",
-  "description": "Bandcamp music provider for cliamp",
+  "version": "1.1.0",
+  "description": "Browse your purchases and play tracks from your Bandcamp collection.",
   "permissions": [
     "provider",
     "http",
@@ -40,20 +40,20 @@
   "fields": [
     {
       "key": "user",
-      "label": "User"
+      "label": "Subsonic username"
     },
     {
       "key": "password",
-      "label": "Password",
+      "label": "Subsonic password",
       "secret": true
     },
     {
       "key": "url",
-      "label": "Url"
+      "label": "Custom API URL"
     },
     {
       "key": "browse_sort",
-      "label": "Browse sort"
+      "label": "Album order"
     }
   ]
 }
